@@ -1,0 +1,33 @@
+h1 {
+    background-color: red;
+    color: white;
+    width: 300px;
+    height: 50px;
+    margin: auto;
+    text-align: center;
+}
+
+.counter {
+    color: crimson;
+    font-size: 40px;
+    font-family: cursive;
+    text-align: center;
+}
+
+.loadingbar1 {
+    border-radius: 79px;
+    width: 45vw;
+    height: 3vh;
+    position: relative;
+    background-color: rgba(128, 128, 128, 0.797);
+    margin: auto;
+}
+
+.loadingbar2 {
+    border-radius: 79px;
+    width: 0;
+    height: 3vh;
+
+    position: absolute;
+    background-color: red;
+}

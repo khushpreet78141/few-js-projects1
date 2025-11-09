@@ -1,0 +1,74 @@
+.container {
+    background-color: pink;
+    display: flex;
+    height: 100vh;  
+    width: 100vw;
+    gap: 373px; 
+}
+
+
+.boxLeft {
+    width: 40vw;
+    height: 80vh;
+    /*border: 2px solid black;*/
+    position: relative;
+    transition: all 0.5s ease-in;
+}
+
+.boxLeft img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+
+}
+
+.boxLeft button {
+    right: 120px;
+    position: absolute;
+    top: 154px;
+    font-size: 34px;
+}
+.boxRight {
+    width: 40vw;
+    height: 80vh;
+    /*border: 2px solid black;*/
+    position: relative;
+    right: 34px;
+    transition: all 0.5s ease-in;
+}
+
+
+.boxRight img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.boxRight button {
+    right: 120px;
+    position: absolute;
+    top: 154px;
+    font-size: 34px;
+}
+.activeLeft{
+    transition: all 0.9s ease-in;
+    width: 100vw;
+    height: 100vh;
+}
+
+.img{
+    width: 600px;
+    height: 600px;
+    transition: all 0.9s ease-in;
+}
+
+
+
+
+
+
+
+
+
+

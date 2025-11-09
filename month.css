@@ -1,0 +1,61 @@
+.container{
+    background-color: rgb(0, 0, 0);
+    width: 40vw;
+    height: 70vh;
+    border-radius: 20px;
+    color: white;
+    margin: 100px auto;
+    
+    
+
+}
+.month{
+    background-color: skyblue;
+    width: 100%;
+    height: 160px;
+    color: white;
+    border-radius: 10px;
+}
+.weekdays{
+    display: flex;
+    gap: 10px;
+    font-size: 34px;
+    justify-content: space-evenly;
+}
+.days{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    grid-template-rows: repeat(5,50px);
+
+}
+h1{
+    margin: 10px auto;
+    text-align: center;
+    font-size: 44px;
+    color: black;
+}
+p{
+    margin: 30px auto;
+    text-align: center;
+    font-size: 40px;
+    color: black;
+}
+.days{
+    gap:45px;
+    
+    font-size: 25px;
+    padding: 10px;
+}
+.days .today{
+    background-color: skyblue;
+}
+.days div{
+    padding: 10px;
+    margin: 2px;
+    text-align: center;
+    width: 25px;
+    height: 25px;
+}
+.days div:hover{
+    border:1px solid gray;
+}

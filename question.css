@@ -1,0 +1,50 @@
+.questions{
+    background-color: rgba(0, 255, 255, 0.303);
+    /*width: 100vw;*/
+    height: 100vh;
+    padding: 120px;
+    
+}
+.questions .header{
+    background-color: white;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    border-radius: 5px;
+    font-size: 34px;
+    width: 70vw;
+}
+.question{
+    margin: 40px;
+    padding: 5px;
+}
+
+p{
+    display: none;
+    background-color: white;
+    font-size: 25px;
+    color: black;
+    width: 70vw;
+    margin: 0;
+    border: 2px solid rgba(128, 128, 128, 0.604);
+
+}
+.question .minus-icon{
+    display: none;
+}
+.show-text .minus-icon{
+    display: block;
+    
+}
+.show-text .fa-plus{
+    display: none;
+    
+}
+.show-text p{
+    display: block; 
+      
+
+}
+

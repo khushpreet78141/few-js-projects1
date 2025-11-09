@@ -1,0 +1,36 @@
+.body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+    
+    
+
+}
+.images img{
+    width: 355px;
+    height: 355px;
+    margin: 30px;
+    border-radius: 10px;
+    box-shadow: 1px 2px 4px gray;
+    /*padding: 200px;
+    background-color: rgba(2, 2, 255, 0.375);*/
+}
+.images{
+    padding: 50px;
+    margin: 34px 130px;
+}
+button{
+    font-size: 35px;
+    padding: 5px;
+    width: 230px;
+    background-color: pink;
+    border: none;
+    border-radius: 20px;
+    
+}
+.button{
+    margin: auto;
+    width: 230px;
+}

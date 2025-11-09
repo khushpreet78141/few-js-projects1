@@ -1,0 +1,95 @@
+.background{
+    height: 100vh;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYRm-HJp2N4GPrlusINk2EyCePgYh1jn1PSTnUe4QrzqCNI37B9sOm_Fa_BG6o68ZTtHc&usqp=CAU");
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+    color: white;
+    transition: filter 0.7s;
+
+}
+html, body {
+    padding: 0;
+    margin: 0 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+.front{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    position: relative;
+    
+}
+.front button{
+    font-size: 2rem;
+    padding: 5px;
+    font-weight: bold;
+}
+.front h1{
+    margin-top: 400px;
+}
+.front button:hover{
+    background-color: rgba(128, 128, 128, 0.386);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 2.1rem;
+}
+.back{
+    border-radius: 20px;
+    position: absolute;
+    justify-content: center;
+    top: 254px;
+    left: 495px;
+    padding: 10px;
+    width: 35vw;
+    height: 40vh;
+   transform: translate(-50%,-50%)scale(0.8);
+    opacity: 0;
+    transition: all 0.7s ease;
+    background-image: url("https://images.pexels.com/photos/567985/pexels-photo-567985.jpeg?cs=srgb&dl=pexels-katlovessteve-567985.jpg&fm=jpg");
+}
+.box h2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.box h2 span{
+    font-size: 54px;
+
+}
+.box h2 i{
+   margin: 20px;
+    font-size: 34px;
+}
+.box h3{
+    color: blue;
+    font-size: 34px;
+
+}
+.box input{
+    font-size: 34px;
+}
+#join button{
+    font-size: 34px;
+    margin: 20px;
+    color: blue;
+}
+.background.active{
+    filter: blur(5px) brightness(0.7);
+    
+}
+
+.back.active{   
+    opacity: 1;
+    transform: scale(1);    
+}
+
+
+

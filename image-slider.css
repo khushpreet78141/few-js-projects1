@@ -1,0 +1,41 @@
+.container{
+    width: 80vw;
+    height: 900px;
+    border: 2px solid black;
+    margin: auto;
+    box-shadow: 2px 14px 41px gray;
+    overflow: hidden;
+     position: relative;
+
+}
+.image-container{
+    transition : 0.4s ease-in-out;
+    width: calc(80vw * 4);
+     display: flex;
+     position: relative;
+}
+.image-container img{
+    width: 70vw;
+    height: 900px;
+    object-fit: cover;
+    
+}
+.buttons{
+    position: absolute;
+    transform: translateY(50%);
+    top: 45%;    
+}
+
+.buttons .fa-chevron-left{
+    font-size: 80px;
+    color: gray;    
+}
+.buttons .fa-chevron-right{
+    font-size: 80px;
+    color: gray;
+    margin-left: 1134px;   
+}
+
+
+
+

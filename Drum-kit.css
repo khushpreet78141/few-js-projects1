@@ -1,0 +1,28 @@
+.container{
+    margin: 200px auto;
+    
+    height: 344px;
+    text-align: center;
+}
+.box{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+
+}
+.box img{
+    width: 100px;
+    height: 100px;
+}
+button{
+    border-radius: 20px;
+    font-size: 34px;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 10px;
+    background-color: rgba(135, 207, 235, 0.656);
+    padding: 20px;
+    box-shadow: 2px 2px 7px rgba(128, 128, 128, 0.468);
+    border: none;
+}
